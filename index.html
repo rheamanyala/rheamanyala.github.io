@@ -198,5 +198,12 @@ function shrink(){
 addEventListener('scroll',shrink,{passive:true});
 shrink();
 </script>
+<script>
+  const nameCard = document.querySelector('.hero header');
+  nameCard.style.cursor = 'pointer';
+  nameCard.addEventListener('click', () => {
+    window.scrollBy({ top: window.innerHeight * 0.5, behavior: 'smooth' });
+  });
+  </script>
 </body>
 </html>
