@@ -121,6 +121,16 @@ nav{padding:12px 24px;gap:8px 20px}
   padding-bottom: 28px;
   margin-bottom: 28px;
 }
+/* Subtle shadow under the boxes */
+section, footer, nav, .hero header {
+  box-shadow: 0 8px 20px rgba(30, 34, 14, 0.3);
+}
+
+@media (hover: hover) {
+  section:hover, footer:hover, nav:hover, .hero header:hover {
+    box-shadow: 0 16px 34px rgba(30, 34, 14, 0.5);  /* a bit deeper on hover */
+  }
+}
 </style>
 </head>
 <body>
